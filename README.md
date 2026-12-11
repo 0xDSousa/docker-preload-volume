@@ -15,6 +15,9 @@ Originally created while working at qubIT to support a Bash-based Docker orchest
 ## Usage
 
 ```bash
+git clone https://github.com/0xDSousa/docker-preload-volume.git
+cd docker-preload-volume
+chmod +x docker-preload-volume.sh
 ./docker-preload-volume.sh -f <folder> -v <volume> [-a]
 ```
 
@@ -62,6 +65,9 @@ volumes:
 1. Validates input flags, source directory readability, and Docker daemon connectivity.
 2. Creates the target volume if it does not exist (or verifies `-a` was provided when it already exists).
 3. Streams the contents of `<folder>` with `tar` over `stdin` into a temporary `--rm` `alpine:latest` container that extracts directly into the mounted volume.
+
+> [!NOTE]
+> `tar` preserves numeric file ownership (UID/GID) from `<folder>` inside the volume. If your target container runs as a specific non-root user, ensure the source directory permissions match.
 
 ## License
 
