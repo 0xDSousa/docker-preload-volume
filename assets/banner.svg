@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-label="Docker Preload Volume — Populate named Docker volumes directly from a local folder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091021" />
+      <stop offset="55%" stop-color="#0E182B" />
+      <stop offset="100%" stop-color="#092038" />
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#2496ED" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#2496ED" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2496ED" />
+    </linearGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2496ED" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowA)" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowB)" />
+
+  <!-- Subtle container block motif -->
+  <g opacity="0.14" fill="#38BDF8">
+    <rect x="760" y="38" width="14" height="12" rx="2" />
+    <rect x="778" y="38" width="14" height="12" rx="2" />
+    <rect x="796" y="38" width="14" height="12" rx="2" />
+    <rect x="778" y="54" width="14" height="12" rx="2" />
+    <rect x="796" y="54" width="14" height="12" rx="2" />
+  </g>
+
+  <!-- Emblem: Halo ring + volume cylinder + preload arrow -->
+  <g transform="translate(118, 120)">
+    <circle cx="0" cy="0" r="64" fill="#0F172A" opacity="0.9" />
+    <circle cx="0" cy="0" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="312 66" transform="rotate(-18)" />
+    <circle cx="43" cy="-42" r="9" fill="#38BDF8" />
+    <circle cx="43" cy="-42" r="14" fill="#38BDF8" opacity="0.22" />
+
+    <ellipse cx="0" cy="2" rx="28" ry="9" fill="#0B1324" stroke="url(#ringGrad)" stroke-width="3.4" />
+    <path d="M -28 2 V 26 C -28 31 -15 35 0 35 C 15 35 28 31 28 26 V 2" fill="#0B1324" stroke="url(#ringGrad)" stroke-width="3.4" />
+    <path d="M -28 14 C -28 19 -15 23 0 23 C 15 23 28 19 28 14" fill="none" stroke="#38BDF8" stroke-width="2.2" opacity="0.55" />
+    <line x1="0" y1="-34" x2="0" y2="-2" stroke="#7DD3FC" stroke-width="4" stroke-linecap="round" />
+    <path d="M -11 -12 L 0 -1 L 11 -12" fill="none" stroke="#7DD3FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="220" y="95" font-size="48" font-weight="800" letter-spacing="-1.1" fill="#F8FAFC">
+      Docker <tspan fill="url(#titleAccent)">Preload</tspan>
+    </text>
+    <text x="222" y="129" font-size="16.5" font-weight="400" fill="#94A3B8">
+      Populate named Docker volumes from a local folder — no builder image needed
+    </text>
+
+    <g transform="translate(220, 152)">
+      <rect x="0" y="0" width="560" height="42" rx="21" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="5" fill="#38BDF8" />
+      <text x="42" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#E2E8F0">
+        tar ./config → alpine:latest <tspan fill="#64748B">→ external volume</tspan>
+      </text>
+      <rect x="488" y="10" width="58" height="22" rx="11" fill="#2496ED" opacity="0.20" />
+      <text x="517" y="25" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.8" fill="#7DD3FC">BASH</text>
+    </g>
+  </g>
+</svg>
