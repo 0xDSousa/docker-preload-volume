@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Docker Preload Volume — Populate named Docker volumes from a local folder" width="100%" />
+  <img src="assets/banner.svg" alt="Docker Preload Volume: Populate named Docker volumes from a local folder" width="100%" />
 </p>
 
 Creates and populates a Docker volume from a local directory without building an intermediate Dockerfile or image. The resulting volume can be declared as `external` in Docker Compose or mounted directly by containers.
@@ -73,4 +73,4 @@ volumes:
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+Licensed under the [MIT License](LICENSE).
